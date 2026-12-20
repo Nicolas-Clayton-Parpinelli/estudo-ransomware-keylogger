@@ -21,7 +21,7 @@ Projeto prático desenvolvido para o desafio da **DIO (Digital Innovation One)**
 ```text
 simulador-malware-python/
 ├── README.md
-├── images/
+├── imagens/
 │   ├── 01-ransomware-antes-dados.png
 │   ├── 02-ransomware-antes-senhas.png
 │   ├── 03-ransomware-execucao.png
@@ -75,24 +75,24 @@ Nesta etapa, foi simulado o sequestro de dados por meio de criptografia simétri
 - `teste_files/dados_confidenciais.txt`
 - `teste_files/senhas.txt`
 
-![Dados antes da execução](images/01-ransomware-antes-dados.png)
-![Senhas antes da execução](images/02-ransomware-antes-senhas.png)
+![Dados antes da execução](imagens/01-ransomware-antes-dados.png)
+![Senhas antes da execução](imagens/02-ransomware-antes-senhas.png)
 
 ### Execução, criptografia e nota de resgate
 O script gera a chave simétrica (`chave.key`), percorre o diretório alvo criptografando os arquivos e grava a mensagem simulada (`LEIA ISSO.txt`).
 
-![Execução do Ransomware](images/03-ransomware-execucao.png)
-![Dados criptografados](images/04-ransomware-criptografado-dados.png)
-![Senhas criptografadas](images/05-ransomware-criptografado-senhas.png)
-![Chave gerada](images/06-ransomware-chave-gerada.png)
-![Nota de resgate simulada](images/07-ransomware-nota-resgate.png)
+![Execução do Ransomware](imagens/03-ransomware-execucao.png)
+![Dados criptografados](imagens/04-ransomware-criptografado-dados.png)
+![Senhas criptografadas](imagens/05-ransomware-criptografado-senhas.png)
+![Chave gerada](imagens/06-ransomware-chave-gerada.png)
+![Nota de resgate simulada](imagens/07-ransomware-nota-resgate.png)
 
 ### Recuperação (descriptografia)
 Utilizando a chave gerada no laboratório (`chave.key`), o script de descriptografia restaura o conteúdo original dos arquivos.
 
-![Terminal durante descriptografia](images/08-ransomware-descriptografia-terminal.png)
-![Dados restaurados](images/09-ransomware-restaurado-dados.png)
-![Senhas restauradas](images/10-ransomware-restaurado-senhas.png)
+![Terminal durante descriptografia](imagens/08-ransomware-descriptografia-terminal.png)
+![Dados restaurados](imagens/09-ransomware-restaurado-dados.png)
+![Senhas restauradas](imagens/10-ransomware-restaurado-senhas.png)
 
 ### Observações técnicas do laboratório
 - **Divergência de diretório:** durante os testes, observou-se que o script de criptografia referenciava `test_files`, enquanto o diretório real do laboratório era `teste_files` (mesmo nome utilizado no script de descriptografia). O alinhamento dos caminhos é essencial para evitar falhas de execução.
@@ -200,17 +200,17 @@ Nesta etapa, foi desenvolvido um capturador de teclas com a biblioteca `pynput`,
 ### Captura local e execução furtiva (`keylogger_local.py`)
 O script intercepta eventos de teclado e armazena os caracteres em `log.txt`. Para demonstrar como ameaças ocultam sua presença do usuário comum, testou-se tanto a execução padrão (`.py`, com janela de terminal) quanto a extensão `.pyw` no Windows, que roda em segundo plano sem exibir console.
 
-![Execução do keylogger (.py)](images/11-keylogger-execucao-py.png)
-![Log registrado no Bloco de Notas](images/12-keylogger-bloco-notas-log.png)
-![Execução em segundo plano (.pyw)](images/13-keylogger-execucao-pyw.png)
-![Captura em navegação web](images/14-keylogger-web-log.png)
-![Captura no WhatsApp Web](images/15-keylogger-whatsapp-web.png)
+![Execução do keylogger (.py)](imagens/11-keylogger-execucao-py.png)
+![Log registrado no Bloco de Notas](imagens/12-keylogger-bloco-notas-log.png)
+![Execução em segundo plano (.pyw)](imagens/13-keylogger-execucao-pyw.png)
+![Captura em navegação web](imagens/14-keylogger-web-log.png)
+![Captura no WhatsApp Web](imagens/15-keylogger-whatsapp-web.png)
 
 ### Envio automático por e-mail (`keylogger_email.py`)
 Para simular a exfiltração remota de dados, o script armazena as teclas em memória e utiliza `smtplib` e `Timer` para disparar relatórios periódicos a uma conta de e-mail de demonstração.
 
-![E-mail recebido no laboratório](images/16-keylogger-email-recebido.png)
-![Conteúdo do log enviado por e-mail](images/17-keylogger-bloco-notas-email.png)
+![E-mail recebido no laboratório](imagens/16-keylogger-email-recebido.png)
+![Conteúdo do log enviado por e-mail](imagens/17-keylogger-bloco-notas-email.png)
 
 ### Códigos (`keylogger_local.py` e `keylogger_email.py`)
 
